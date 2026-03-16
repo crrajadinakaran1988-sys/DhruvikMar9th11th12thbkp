@@ -1,0 +1,3 @@
+Hello, this is a writable stream example.
+This data will be written to output.txt.
+Hello, Raja How are you?
